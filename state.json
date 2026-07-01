@@ -1,0 +1,14 @@
+{
+  "initialBalance": 30,
+  "balance": 30,
+  "ITMs": 0,
+  "OTMs": 0,
+  "ATMs": 0,
+  "winStreak": 0,
+  "lossStreak": 0,
+  "maxWinStreak": 0,
+  "maxLossStreak": 0,
+  "initialAmount": 1,
+  "invest": 1,
+  "levelCount": 0
+}
